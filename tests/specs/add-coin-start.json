@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Add coin",
+    "steps": [
+      {
+        "expect": [
+          {
+            "method": "sendMessage",
+            "payload": {
+              "text": "Initiate coin addition flow with popular coin buttons or manual entry"
+            }
+          }
+        ],
+        "send": {
+          "callback": "add_coin:start"
+        }
+      }
+    ]
+  }
+]
