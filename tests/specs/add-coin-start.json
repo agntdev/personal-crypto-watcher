@@ -1,13 +1,13 @@
 [
   {
-    "name": "Add coin",
+    "name": "Add coin shows popular coin buttons",
     "steps": [
       {
         "expect": [
           {
-            "method": "sendMessage",
+            "method": "editMessageText",
             "payload": {
-              "text": "Initiate coin addition flow with popular coin buttons or manual entry"
+              "text": "Pick a popular coin or type a ticker manually:"
             }
           }
         ],

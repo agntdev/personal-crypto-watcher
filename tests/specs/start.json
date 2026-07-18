@@ -1,13 +1,15 @@
 [
   {
-    "name": "/start replies with the welcome + main menu",
+    "name": "/start shows timezone selection for new users",
     "steps": [
       {
         "send": { "text": "/start" },
         "expect": [
           {
             "method": "sendMessage",
-            "payload": { "text": "👋 Welcome! Tap a button below to get started." }
+            "payload": {
+              "text": "👋 Welcome to Crypto Watcher!\n\nFirst, pick your timezone:"
+            }
           }
         ]
       }

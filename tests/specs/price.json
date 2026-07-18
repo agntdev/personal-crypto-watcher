@@ -1,13 +1,13 @@
 [
   {
-    "name": "/price",
+    "name": "/price shows empty watchlist",
     "steps": [
       {
         "expect": [
           {
             "method": "sendMessage",
             "payload": {
-              "text": "Check current price of watchlist or specific ticker"
+              "text": "Your watchlist is empty — tap /start to add coins."
             }
           }
         ],
