@@ -1,13 +1,13 @@
 [
   {
-    "name": "/stats",
+    "name": "/stats shows admin analytics",
     "steps": [
       {
         "expect": [
           {
             "method": "sendMessage",
             "payload": {
-              "text": "Show admin analytics: user counts and top alerts"
+              "text": "📊 Admin stats\n\n👥 Active users: 0\n📋 Total watchlist entries: 0\n\n🏆 Top tickers by users:\nNo watchlist entries yet.\n\n🔔 Users with alerts: 0\n✅ System operational"
             }
           }
         ],

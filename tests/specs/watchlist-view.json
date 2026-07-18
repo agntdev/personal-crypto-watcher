@@ -1,13 +1,13 @@
 [
   {
-    "name": "Watchlist",
+    "name": "Watchlist shows empty state",
     "steps": [
       {
         "expect": [
           {
-            "method": "sendMessage",
+            "method": "editMessageText",
             "payload": {
-              "text": "Display current watchlist entries with management options"
+              "text": "Your watchlist is empty — tap ➕ Add coin to add your first coin."
             }
           }
         ],
